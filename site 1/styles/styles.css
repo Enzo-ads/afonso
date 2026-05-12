@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+
+
+
+#caixaDois{
+    width: 300px;
+    height: 300px;
+}
+
+/*Mobile*/
+@media (max-width: 750px){
+    #caixaDois{
+        background-color: #676767;
+    }
+    #tablet{
+        display: none;
+    }
+    #desktop{
+        display: none;
+    }
+}
+/*tablet*/
+@media (min-width: 751px){
+    #caixaDois{
+        background-color: #8a2121;
+    }
+    #mobile{
+        display: none;
+    }
+    #tablet{
+        display: block;
+    }
+    #desktop{
+        display: none;
+    }
+}
+
+/*Desktop*/
+@media (min-width: 902px){
+    #mobile{
+        display: none;
+    }
+    #tablet{
+        display: none;
+    }
+    #desktop{
+        display: block;
+    }
+    #caixaDois{
+        background-color: #110f8609;
+    }
+}
